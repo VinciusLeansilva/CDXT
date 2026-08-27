@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --bg-body: linear-gradient(135deg, #141e30, #243b55);
+    --bg-calc: #1e1e1e;
+    --bg-display: #0a0a0a;
+    --btn-default: #333333;
+    --btn-hover: #444444;
+    --btn-operator: #f39c12;
+    --btn-operator-hover: #d68910;
+    --btn-func: #3498db;
+    --btn-func-hover: #2980b9;
+    --btn-clear: #e74c3c;
+    --btn-equals: #2ecc71;
+    --text-color: #ffffff;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--bg-body);
+}
+
+.calculator {
+    background-color: var(--bg-calc);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.6);
+    width: 380px; 
+}
+
+.display {
+    background-color: var(--bg-display);
+    color: var(--text-color);
+    font-size: 2em;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: inset 0px 5px 15px rgba(0,0,0,0.5);
+    overflow-x: auto;
+    white-space: nowrap;
+    letter-spacing: 2px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: var(--btn-default);
+    color: var(--text-color);
+    transition: all 0.2s ease;
+    box-shadow: 0px 4px 0px #1a1a1a;
+}
+
+button:hover { background-color: var(--btn-hover); }
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0px 0px 0px #1a1a1a;
+}
+
+.operator { background-color: var(--btn-operator); box-shadow: 0px 4px 0px #a66b05; }
+.operator:hover { background-color: var(--btn-operator-hover); }
+
+.func { background-color: var(--btn-func); box-shadow: 0px 4px 0px #1b6291; font-size: 0.9em; }
+.func:hover { background-color: var(--btn-func-hover); }
+
+.clear { background-color: var(--btn-clear); box-shadow: 0px 4px 0px #962518; }
+.clear:hover { background-color: #c0392b; }
+
+.equals { background-color: var(--btn-equals); box-shadow: 0px 4px 0px #1a8f4c; }
+.equals:hover { background-color: #27ae60; }
+
+.span-2 { grid-column: span 2; }
